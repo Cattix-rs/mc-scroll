@@ -64,3 +64,4 @@ extern "C" __declspec(dllexport) void stopscrolling()
         CloseHandle(scrolling);
 	}
 }
+//test
