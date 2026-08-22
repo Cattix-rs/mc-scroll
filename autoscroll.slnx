@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="autoscroll/autoscroll.vcxproj" Id="99471cc0-94a2-48e2-9176-1354334a8dcb" />
+</Solution>
